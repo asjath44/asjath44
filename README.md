@@ -7,10 +7,10 @@ I build Python systems for applied machine learning, MLOps, and document search.
 
 | Project | What it demonstrates |
 |---|---|
-| [MLOps Capstone](https://github.com/asjath44/production-mlops-capstone) | In a local churn simulation, release checks rejected a deliberately bad model, and a rollback drill restored the previous version. |
-| [Real-Time Fraud Detection](https://github.com/asjath44/real-time-fraud-detection) | Time-based validation and cost-based review thresholds, with a synthetic streaming demo and a separate public-data benchmark. |
-| [Enterprise RAG Assistant](https://github.com/asjath44/enterprise-rag-knowledge-assistant) | Offline document search that cites source pages and declines to answer when the documents don’t support an answer. |
-| [AI Workflow Automation Agent](https://github.com/asjath44/ai-workflow-automation-agent) | Approval before writes, retries that don’t duplicate actions, and an audit trail. |
+| ⚙️ [MLOps Capstone](https://github.com/asjath44/production-mlops-capstone) | In a local churn simulation, release checks rejected a deliberately bad model, and a rollback drill restored the previous version. |
+| 🛡️ [Real-Time Fraud Detection](https://github.com/asjath44/real-time-fraud-detection) | Time-based validation and cost-based review thresholds, with a synthetic streaming demo and a separate public-data benchmark. |
+| 🔎 [Enterprise RAG Assistant](https://github.com/asjath44/enterprise-rag-knowledge-assistant) | Offline document search that cites source pages and declines to answer when the documents don’t support an answer. |
+| 🤖 [AI Workflow Automation Agent](https://github.com/asjath44/ai-workflow-automation-agent) | Approval before writes, retries that don’t duplicate actions, and an audit trail. |
 
 ## 🎓 Education and credentials
 
