@@ -5,6 +5,8 @@ I build Python systems for applied machine learning, MLOps, and document search.
 
 ## 🛠️ Featured projects
 
+[▶ Try the live Fraud Detection walkthrough](https://asjath44-fraud-walkthrough.streamlit.app/) · Three fictional payment scenarios. No account or payment details required.
+
 | Project | What it demonstrates |
 |---|---|
 | 🛡️ [Real-Time Fraud Detection](https://github.com/asjath44/real-time-fraud-detection) | Time-based evaluation on public card data showed a trade-off: gradient boosting raised fewer false alarms, while logistic regression caught more fraud. The streaming demo uses synthetic data. |
