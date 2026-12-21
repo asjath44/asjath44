@@ -7,10 +7,10 @@ I build Python systems for applied machine learning, MLOps, and document search.
 
 | Project | What it demonstrates |
 |---|---|
-| ⚙️ [MLOps Capstone](https://github.com/asjath44/production-mlops-capstone) | In a local churn simulation, release checks rejected a deliberately bad model, and a rollback drill restored the previous version. |
-| 🛡️ [Real-Time Fraud Detection](https://github.com/asjath44/real-time-fraud-detection) | Time-based validation and cost-based review thresholds, with a synthetic streaming demo and a separate public-data benchmark. |
-| 🔎 [Enterprise RAG Assistant](https://github.com/asjath44/enterprise-rag-knowledge-assistant) | Offline document search that cites source pages and declines to answer when the documents don’t support an answer. |
-| 🤖 [AI Workflow Automation Agent](https://github.com/asjath44/ai-workflow-automation-agent) | Approval before writes, retries that don’t duplicate actions, and an audit trail. |
+| 🛡️ [Real-Time Fraud Detection](https://github.com/asjath44/real-time-fraud-detection) | Time-based evaluation on public card data showed a trade-off: gradient boosting raised fewer false alarms, while logistic regression caught more fraud. The streaming demo uses synthetic data. |
+| 🔎 [Offline Document Search with Citations](https://github.com/asjath44/enterprise-rag-knowledge-assistant) | Keyword-based search returns excerpts with page citations and attempts to refuse unsupported questions. A language model is optional. |
+| ⚙️ [MLOps Lifecycle Simulation](https://github.com/asjath44/production-mlops-capstone) | A local churn simulation with synthetic data showed release checks rejecting a deliberately bad model and a rollback restoring the previous version. |
+| 🤖 [Approval-Based Workflow Automation](https://github.com/asjath44/ai-workflow-automation-agent) | The default rule-based planner pauses before writes, avoids duplicate actions on retry, and leaves an audit trail. |
 
 ## 🎓 Education and credentials
 
