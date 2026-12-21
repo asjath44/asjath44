@@ -13,6 +13,7 @@ I build Python systems for applied machine learning, MLOps, and document search.
 | 🔎 [Offline Document Search with Citations](https://github.com/asjath44/enterprise-rag-knowledge-assistant) | Keyword-based search returns excerpts with page citations and attempts to refuse unsupported questions. A language model is optional. |
 | ⚙️ [MLOps Lifecycle Simulation](https://github.com/asjath44/production-mlops-capstone) | A local churn simulation with synthetic data showed release checks rejecting a deliberately bad model and a rollback restoring the previous version. |
 | 🤖 [Approval-Based Workflow Automation](https://github.com/asjath44/ai-workflow-automation-agent) | The default rule-based planner pauses before writes, avoids duplicate actions on retry, and leaves an audit trail. |
+| 🌱 [SkillForge AI — Attrition Risk & Retention Support](https://github.com/asjath44/SkillForge-AI) | Calibrated logistic regression beat fancier models on fictional IBM HR data (test PR-AUC 0.605, recall 74.5% at 37.2% precision). Protected attributes are audit-only, the threshold respects HR review capacity, and recommendations are supportive, human-reviewed actions — never punishment. Fully offline, no external LLM. |
 
 ## 🎓 Education and credentials
 
