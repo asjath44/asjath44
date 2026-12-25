@@ -5,7 +5,7 @@ I build Python systems for applied machine learning, MLOps, and document search.
 
 ## 🛠️ Featured projects
 
-[▶ Try the Fraud Detection walkthrough](https://asjath44.github.io/fraud-walkthrough.html) · Three fictional payment scenarios, opens instantly. No account or payment details required.
+[▶ Try the live Fraud Detection walkthrough](https://asjath44-fraud-walkthrough.streamlit.app/) · Three fictional payment scenarios. No account or payment details required.
 
 | Project | What it demonstrates |
 |---|---|
